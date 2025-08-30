@@ -1,0 +1,157 @@
+@charset "UTF-8";
+
+head{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-image: url("../images/track background.jpg");
+    background-size: cover;
+}
+
+header {
+    color: #2a3647;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+	height: 3.5rem;
+}
+
+header .logo img{
+	height: 100%;
+	width: 100%;
+}
+
+header nav a {
+    color: #2a3647;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+main{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #2a3647;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    max-width: 500px;
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 50px 0 0 50px;
+    outline: none;
+    font-size: 15px;
+    background: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.search-form input[type="text"]:focus {
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+.search-form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0 50px 50px 0;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search-form button:hover {
+    background: linear-gradient(135deg, #0056b3, #0096c7);
+    transform: scale(1.05);
+}
+
+/* Bus cards grid */
+.bus-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual bus card */
+.bus-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.bus-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.bus-card h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #0078d7;
+}
+
+.bus-card p {
+    margin-top: 10px;
+    color: #444;
+    font-size: 1rem;
+}
+
+/* Empty message */
+.empty-msg {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    grid-column: 1 / -1;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

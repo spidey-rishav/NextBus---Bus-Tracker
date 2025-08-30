@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+head{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-image: url("../images/track background.jpg");
+    background-size: cover;
+}
+
+header {
+    color: #2a3647;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+	height: 3.5rem;
+}
+
+header .logo img{
+	height: 100%;
+	width: 100%;
+}
+
+header nav a {
+    color: #2a3647;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    padding: 20px;
+}
+
+main h1{
+	font-size: 3rem;
+}
+
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    background: rgba(255, 242, 0, 0.58);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(1,1,2,1);
+    width: 300px;
+    transition: transform 0.2s ease-in-out;
+    text-wrap: wrap;
+}
+
+.card:hover{
+	transform: scale(105%);
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #27ae60;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #2ecc71;
+}

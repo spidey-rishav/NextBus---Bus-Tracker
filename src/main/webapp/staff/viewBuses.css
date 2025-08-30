@@ -1,0 +1,107 @@
+@charset "UTF-8";
+
+head{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("../images/track background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+header {
+    color: #2a3647;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+	height: 3.5rem;
+}
+
+header .logo img{
+	height: 100%;
+	width: 100%;
+}
+
+header nav{
+	display: flex;
+}
+
+header nav a {
+    color: #2a3647;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #f1c40f;
+}
+
+table {
+    width: 80%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f1c40f;
+    color: black;
+}
+
+td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+td a{
+	color: red;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+a.button {
+    background-color: #f1c40f;
+    padding: 6px 12px;
+    color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+a.button:hover {
+    background-color: #d4ac0d;
+}
+
+.add-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #f1c40f;
+    text-decoration: none;
+}
+
+.add-link:hover {
+    text-decoration: underline;
+}

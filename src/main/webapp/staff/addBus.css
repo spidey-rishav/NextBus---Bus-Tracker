@@ -1,0 +1,99 @@
+@charset "UTF-8";
+
+head{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("../images/track background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+header {
+    color: #2a3647;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+	height: 3.5rem;
+}
+
+header .logo img{
+	height: 100%;
+	width: 100%;
+}
+
+header nav{
+	display: flex;
+}
+
+header nav a {
+    color: #2a3647;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #f1c40f;
+}
+
+form {
+    background: rgba(0, 0, 0, 0.6);
+    width: 400px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #f1c40f;
+    border: none;
+    padding: 10px 20px;
+    color: black;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #d4ac0d;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #f1c40f;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
